@@ -24,7 +24,7 @@ Consumidores secundários: carnívoros que se alimentam de herbívoros, como sap
 
 Consumidores terciários: predadores de topo, como águias e onças.
 
-Decompositores
+Decompositores 
 
 Organismos responsáveis por decompor matéria orgânica e devolver nutrientes ao ambiente.
 
